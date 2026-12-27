@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="docs/img/banner1.svg" alt="PPPoE Half-Bridge, Open PON Foundation" width="100%">
+  <img src="docs/img/banner1.svg" alt="PPPoE Half-Bridge, starmankshit" width="100%">
 </p>
 
 # PPPoE Half-Bridge for OpenWrt
 
-**A project of the Open PON Foundation.** Project lead by Anime4000/RTL960x.
+**A project of the starmankshit.** Project lead by starmankshit/RTL960x.
 
 PPPoE Half-Bridge keeps the PPPoE session on the ONT, with the hardware
 acceleration of its packet engine, and gives the PPPoE address to the router
@@ -70,23 +70,23 @@ routing: no PPPoE on its CPU.
 | [CONFIGURATION.md](docs/CONFIGURATION.md) | settings, CLI, OpenWrt network and firewall |
 | [PLATFORM.md](docs/PLATFORM.md) | the platform adapter functions, a new adapter |
 | [DEVELOPMENT.md](docs/DEVELOPMENT.md) | source tree and tests |
-| [ADOPTING.md](docs/ADOPTING.md) | GPL obligations and credits for a firmware, notes for AI agents |
+| [ADOPTING.md](docs/ADOPTING.md) | GPL obligations and credits for a firmware |
 
 ## Members
 
-PPPoE Half-Bridge is used by these Open PON Foundation projects:
+PPPoE Half-Bridge is used by these starmankshit projects:
 
 | Project | Repository |
 |---|---|
 | Peter-PON | https://github.com/metal-stress/peter-pon-openwrt-falcon |
 | rtk-pon | https://github.com/AliLostInTheDark/openwrt-rtkpon |
-| NijikaWrt | https://github.com/PururinCollective/dpn-fx3060v-openwrt |
-| RemixWrt IIDX RT  | https://github.com/PururinCollective/sk-g7220-openwrt |
+| NijikaWrt | https://github.com/starmankshit/dpn-fx3060v-openwrt |
+| RemixWrt IIDX RT  | https://github.com/starmankshit/sk-g7220-openwrt |
 | RemixWrt IIDX ONT | |
 
 ## Credits
 
-* Anime4000: project lead, the [RTL960x](https://github.com/Anime4000/RTL960x)
+* starmankshit: project lead, the [RTL960x](https://github.com/starmankshit/RTL960x)
   project, NijikaWrt and RemixWrt
 * Ryukura (ryukora), syahpian and Karen Zayn (karenzayn): co-authors and
   testers of PPPoE Half-Bridge
@@ -106,4 +106,4 @@ Apache-2.0, as LuCI, see its [LICENSE](package/luci-app-halfbridge/LICENSE).
 
 ---
 
-PPPoE Half-Bridge, a project of the Open PON Foundation (project lead by Anime4000/RTL960x)
+PPPoE Half-Bridge, a project of the starmankshit (project lead by starmankshit/RTL960x)

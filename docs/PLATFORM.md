@@ -41,7 +41,7 @@ sourced by `lib.sh` (`hb_config`). `platform auto` takes `realtek-luna` when
    that the peer sees it (an administrative down does not always stop the
    PHY: on the MediaTek ONT it does not).
 2. Write `platform/<name>.sh` with the functions above. Observed behaviour
-   only: no vendor code, no SDK file, no decompiler output (AGENTS.md).
+   only: no vendor code, no SDK file, no decompiler output.
 3. Test it on the host with `tests/netns_test.sh` (its `test` adapter is an
    example), then on the unit with a UART log of the boot and of the role in
    use.
